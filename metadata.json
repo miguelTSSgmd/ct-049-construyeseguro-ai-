@@ -1,0 +1,6 @@
+{
+  "name": "TrazoCAD — Estudio de Planos Arquitectónicos",
+  "description": "Diseñador web interactivo de planos de vivienda en Vue.js con terrenos configurables, secciones drag & drop, muros editables, columnas estructurales automáticas y exportación JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
