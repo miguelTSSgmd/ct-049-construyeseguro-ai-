@@ -21,9 +21,7 @@
   2. Ejecuta la validación del boceto para que el backend en **Express** calcule áreas y presupuesto referencial, y consulte a los modelos Gemini (`gemini-4-hydrogen` / `gemini-3.1-flash-lite`).
   3. Revisa en pantalla las alertas tempranas sobre distribución o dimensiones, las recomendaciones concretas de ajuste, el presupuesto referencial aproximado y la guía de siguientes pasos.
 - **Qué hace la solución con la información:** No se limita a mostrar datos: **avisa** sobre posibles puntos críticos del boceto, **recomienda** ajustes prácticos en el diseño o alcance, y **guía una decisión** concreta (modificar el plano, planificar por etapas o solicitar revisión profesional) antes de comprometer recursos.
-- **Ejecución local (opcional):**
-  - Frontend (**Vue.js**): instalar dependencias con `npm install` y ejecutar en desarrollo con `npm run dev` (configurando `server.allowedHosts` en `vite.config.js` si se expone mediante túnel externo).
-  - Backend (**Express**): instalar dependencias con `npm install`, configurar las variables de `.env.example` (principalmente la clave de API de Gemini y puerto del servidor) e iniciar el servicio con `npm run start` o `node index.js`.
+
 
 ## 3. Uso de IA — criterio C (15 puntos)
 
