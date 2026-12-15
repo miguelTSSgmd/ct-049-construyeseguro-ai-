@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/construyeai.png.jpg" alt="ConstruThon: un edificio dibujado con letras y símbolos de código" width="100%"></p>
+<p align="center"><img src="docs/construyeai.png" alt="ConstruThon: un edificio dibujado con letras y símbolos de código" width="100%"></p>
 
 # ConstruyeSeguro AI
 
