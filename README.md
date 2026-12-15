@@ -1,18 +1,18 @@
-<p align="center"><img src="https://raw.githubusercontent.com/AECODE-ConstruThon/correo-assets/main/encabezado-construthon.jpg" alt="ConstruThon: un edificio dibujado con letras y símbolos de código" width="100%"></p>
+<p align="center"><img src="docs/construyeai.png.jpg" alt="ConstruThon: un edificio dibujado con letras y símbolos de código" width="100%"></p>
 
-# Nombre de tu proyecto
+# ConstruyeSeguro AI
 
 > **ConstruThon 2026** · Equipo **CT-___** · _ConstruyeSeguro AI_
 > ConstruyeSeguro AI entrega prediagnósticos tempranos, recomendaciones y presupuestos referenciales a partir de bocetos básicos para quienes construyen o amplían vivienda en Perú y Colombia.
 
 
-## 1. Problema e impacto — criterio A (25 puntos)
+## 1. Problema e impacto
 
 - **El problema real:** En zonas urbanas y periurbanas de **Perú y Colombia**, una gran parte de la vivienda y las ampliaciones se realizan mediante autoconstrucción sin revisión técnica previa ni estimaciones claras de costo. Esto afecta directamente a familias y propietarios que levantan o modifican sus viviendas sin herramientas accesibles, exponiéndolos a distribuciones deficientes, sobrecostos imprevistos y riesgos estructurales antes de consultar a un especialista.
 - **Para quién es:** Propietarios y familias que planifican construir o ampliar una vivienda básica, así como técnicos o maestros de obra que necesitan contrastar una idea inicial de distribución y costo antes de avanzar.
 - **Qué cambia con ella:** Antes, la persona improvisaba medidas en papel o dependía de cálculos mentales sin claridad sobre posibles fallas básicas o presupuesto aproximado hasta que el gasto ya estaba en marcha. Con **ConstruyeSeguro AI**, arma un boceto básico en la aplicación web y obtiene en minutos alertas tempranas, recomendaciones de ajuste y un estimado referencial para decidir con mayor criterio antes de construir.
 
-## 2. Cómo probar la solución — criterio B (25 puntos)
+## 2. Cómo probar la solución
 
 - **Enlace o canal de prueba:** `https://c0b6-38-25-95-110.ngrok-free.app/`
 - **Acceso:** Acceso abierto de prueba sin credenciales.
@@ -23,7 +23,7 @@
 - **Qué hace la solución con la información:** No se limita a mostrar datos: **avisa** sobre posibles puntos críticos del boceto, **recomienda** ajustes prácticos en el diseño o alcance, y **guía una decisión** concreta (modificar el plano, planificar por etapas o solicitar revisión profesional) antes de comprometer recursos.
 
 
-## 3. Uso de IA — criterio C (15 puntos)
+## 3. Uso de IA 
 
 | Herramienta o modelo | Para qué se usa | Dónde corre |
 |---|---|---|
@@ -41,7 +41,7 @@
   * **Control en la persona:** El usuario (propietario, técnico o proyectista) evalúa las alertas y el presupuesto aproximado frente a su contexto real, y decide si ajusta el boceto en la plataforma, planifica la obra por etapas o detiene el avance para revisar el diseño.
   * **Respaldo al criterio profesional:** Los avisos y el presupuesto tienen carácter orientativo sobre un plano básico; cualquier definición estructural, aprobación normativa (**RNE** en Perú o **NSR-10** en Colombia) o ejecución en obra queda bajo responsabilidad de la persona y de los profesionales habilitados correspondientes.
 
-## 4. Viabilidad — criterio D (10 puntos)
+## 4. Viabilidad 
 
 - **Costo de operación:** Basado en las tarifas vigentes de la API de Google (nivel Standard: `$0.25 / $1.50` por 1M tokens en `gemini-3.1-flash-lite` y `$1.50 / $7.50` en `gemini-4-hydrogen`), asumiendo un promedio de **~3,000 tokens de entrada y ~1,000 tokens de salida por validación** y **5 validaciones mensuales por usuario** sobre una arquitectura **Vue.js + Express**:
   * **Por validación:** entre **~$0.0023 USD** (`gemini-3.1-flash-lite`) y **~$0.012 USD** (`gemini-4-hydrogen`).
